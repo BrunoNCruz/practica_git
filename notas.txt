@@ -4,3 +4,5 @@ Estoy aprendiendo control de versiones.
 
 Estoy aprendiendo a utilizar Git.
 Git permite guardar el historial de cambios de un proyecto.
+
+modificacion que pertenece a la rama pruebas
