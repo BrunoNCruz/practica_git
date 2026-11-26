@@ -1,2 +1,6 @@
 Mi primer repositorio Git.
 Estoy aprendiendo control de versiones.
+
+
+Estoy aprendiendo a utilizar Git.
+Git permite guardar el historial de cambios de un proyecto.
