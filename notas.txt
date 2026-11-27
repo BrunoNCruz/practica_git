@@ -6,3 +6,6 @@ Estoy aprendiendo a utilizar Git.
 Git permite guardar el historial de cambios de un proyecto.
 
 modificacion que pertenece a la rama pruebas
+
+Git permite controlar las versiones de nuestros proyectos.
+GitHub permite alojar y compartir repositorios remotos.
