@@ -1,0 +1,7 @@
+FUNCIONALIDAD: Inicio de sesión
+
+- El usuario debe ingresar su correo electrónico.
+- El usuario debe ingresar su contraseña.
+- El sistema debe validar las credenciales.
+- Si los datos son correctos, permite el acceso.
+- Si los datos son incorrectos, muestra un mensaje de error.
