@@ -7,7 +7,8 @@ Git permite guardar el historial de cambios de un proyecto.
 
 modificacion que pertenece a la rama pruebas
 
-Git permite controlar las versiones de nuestros proyectos.
+Git permite organizar proyectos y trabajar en equipo.
+
 GitHub permite alojar y compartir repositorios remotos.
 
 Estoy modificando este archivo directamente desde GitHub.
