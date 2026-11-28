@@ -14,3 +14,5 @@ Git permite controlar versiones, recuperar cambios, organizar proyectos y trabaj
 GitHub permite alojar y compartir repositorios remotos.
 
 Estoy modificando este archivo directamente desde GitHub.
+
+Los proyectos profesionales utilizan ramas para desarrollar funcionalidades de forma independiente.
