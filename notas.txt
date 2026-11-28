@@ -9,3 +9,5 @@ modificacion que pertenece a la rama pruebas
 
 Git permite controlar las versiones de nuestros proyectos.
 GitHub permite alojar y compartir repositorios remotos.
+
+Estoy modificando este archivo directamente desde GitHub.
