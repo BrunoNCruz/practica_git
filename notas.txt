@@ -1,3 +1,4 @@
+
 Mi primer repositorio Git.
 Estoy aprendiendo control de versiones.
 
@@ -7,7 +8,8 @@ Git permite guardar el historial de cambios de un proyecto.
 
 modificacion que pertenece a la rama pruebas
 
-Git permite controlar las versiones de nuestros proyectos.
+Git permite controlar versiones y recuperar cambios de nuestros proyectos.
+
 GitHub permite alojar y compartir repositorios remotos.
 
 Estoy modificando este archivo directamente desde GitHub.
