@@ -1,0 +1,18 @@
+FUNCIONALIDAD: BUSQUEDA
+
+OBJETIVO:
+Permitir que el usuario encuentre rapidamente
+ideas, problemas y oportunidades registradas.
+
+CRITERIOS INICIALES:
+
+1. Buscar por palabras contenidas en el titulo.
+2. Buscar por palabras contenidas en la descripcion.
+3. Permitir filtrar por categoria.
+4. Permitir filtrar por tipo de registro.
+5. Mostrar los resultados mas relevantes.
+
+CONSIDERACIONES:
+
+La busqueda debe ser sencilla y rapida.
+No debe depender de servicios externos.
